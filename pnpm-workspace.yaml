@@ -4,3 +4,7 @@ allowBuilds:
   lmdb: true
   msgpackr-extract: true
   puppeteer: true
+
+# 1.4.14 以降は @mischnic/json-sourcemap 0.1.1 と互換性がなく、parcel build が失敗する
+overrides:
+  '@lezer/lr': 1.4.13

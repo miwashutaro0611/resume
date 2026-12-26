@@ -1,0 +1,19 @@
+/* PDF 生成時（pnpm pdf）に github-markdown-css へ追加するスタイル */
+.markdown-body table {
+  display: table;
+  /* 右端の罫線が印刷範囲の外に出て欠けるのを防ぐ */
+  max-width: calc(100% - 2px);
+  overflow: visible;
+  break-inside: avoid;
+}
+
+.markdown-body td:first-child {
+  white-space: nowrap;
+}
+
+/* 見出しだけがページ末に残らないようにする */
+.markdown-body :is(h1, h2, h3, h4),
+.markdown-body p:has(+ ul),
+.markdown-body h2 + p {
+  break-after: avoid;
+}

@@ -1,0 +1,4 @@
+[build]
+  command = "pnpm build"
+  # index.html がリポジトリ直下にあり、dist/index.js を参照するため
+  publish = "."

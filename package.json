@@ -16,7 +16,7 @@
     "check:text": "textlint ./*.md",
     "clear": "rm -rf dist .parcel-cache",
     "lint": "run-p 'lint:*'",
-    "lint:format": "prettier --write \"**/*.{js,html}\"",
+    "lint:format": "oxfmt --write \"**/*.{js,html}\"",
     "lint:package": "sort-package-json",
     "lint:text": "textlint --fix ./*.md",
     "pdf": "cat README.md | md-to-pdf --stylesheet https://cdnjs.cloudflare.com/ajax/libs/github-markdown-css/5.5.0/github-markdown.min.css --body-class markdown-body > miwa-resume.pdf",
@@ -38,8 +38,8 @@
     "husky": "^9.1.7",
     "lint-staged": "^17.7.1",
     "npm-run-all2": "^9.1.0",
+    "oxfmt": "^0.84.0",
     "parcel": "^2.16.4",
-    "prettier": "^3.10.3",
     "process": "^0.11.10",
     "sort-package-json": "^4.2.1"
   },

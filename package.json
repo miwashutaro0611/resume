@@ -19,7 +19,7 @@
     "lint:format": "oxfmt --write \"**/*.{js,html}\"",
     "lint:package": "sort-package-json",
     "lint:text": "textlint --fix ./*.md",
-    "pdf": "cat README.md | md-to-pdf --stylesheet https://cdnjs.cloudflare.com/ajax/libs/github-markdown-css/5.5.0/github-markdown.min.css --body-class markdown-body > miwa-resume.pdf",
+    "pdf": "cat README.md | md-to-pdf --stylesheet https://cdnjs.cloudflare.com/ajax/libs/github-markdown-css/5.5.0/github-markdown.min.css --stylesheet pdf.css --body-class markdown-body > miwa-resume.pdf",
     "prepare": "husky"
   },
   "lint-staged": {
@@ -34,6 +34,7 @@
   },
   "devDependencies": {
     "@parcel/core": "^2.16.4",
+    "@parcel/transformer-inline-string": "^2.16.4",
     "buffer": "^6.0.3",
     "husky": "^9.1.7",
     "lint-staged": "^17.7.1",
